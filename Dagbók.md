@@ -1,5 +1,3 @@
-# Dagbók
-
 * ### Vika 15
     * Github pages var set upp og hugmyndin var skrifið niður.
 * ### Vika 16
